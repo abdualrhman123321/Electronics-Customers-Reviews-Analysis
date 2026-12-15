@@ -70,7 +70,7 @@ Explores positive customer feedback, negative complaints, and sentiment patterns
 ### 📦 Product Performance
 Analyzes product review volume, negative reviews, and product-level sentiment.
 
-<img src="power bi dashboard/Producs.png" width="65%">
+<img src="power bi dashboard/Products.png" width="65%">
 
 ### 📅 Trends & Insights
 Examines review volume, average ratings, negative sentiment, and customer review patterns over time.
