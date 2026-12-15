@@ -55,27 +55,27 @@ The dashboard consists of five pages, providing an interactive overview of custo
 ### 🖼️ Cover
 Project introduction and dashboard overview.
 
-<img src="Power BI Dashboard/Cover.png" width="65%">
+<img src="power bi dashboard/Cover.png" width="65%">
 
 ### ⭐ Customer Satisfaction
 An overview of customer ratings, satisfaction indicators, and sentiment distribution.
 
-<img src="Power BI Dashboard/Satisfaction.png" width="65%">
+<img src="power bi dashboard/Satisfaction.png" width="65%">
 
 ### 💬 Customer Feedback & Sentiment
 Explores positive customer feedback, negative complaints, and sentiment patterns.
 
-<img src="Power BI Dashboard/Feedback.png" width="65%">
+<img src="power bi dashboard/Feedback.png" width="65%">
 
 ### 📦 Product Performance
 Analyzes product review volume, negative reviews, and product-level sentiment.
 
-<img src="Power BI Dashboard/Producs.png" width="65%">
+<img src="power bi dashboard/Producs.png" width="65%">
 
 ### 📅 Trends & Insights
 Examines review volume, average ratings, negative sentiment, and customer review patterns over time.
 
-<img src="Power BI Dashboard/Trends.png" width="65%">
+<img src="power bi dashboard/Trends.png" width="65%">
 
 ---
 
