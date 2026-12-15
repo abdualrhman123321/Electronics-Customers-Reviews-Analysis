@@ -65,7 +65,7 @@ An overview of customer ratings, satisfaction indicators, and sentiment distribu
 ### 💬 Customer Feedback & Sentiment
 Explores positive customer feedback, negative complaints, and sentiment patterns.
 
-<img src="power bi dashboard/Feesback. png" width="65%">
+<img src="power bi dashboard/Feesback.png" width="65%">
 
 ### 📦 Product Performance
 Analyzes product review volume, negative reviews, and product-level sentiment.
