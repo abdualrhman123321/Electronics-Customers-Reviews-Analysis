@@ -85,27 +85,13 @@ Examines review volume, average ratings, negative sentiment, and customer review
 
 ---
 
-# 🔄 Workflow
-
-**Data Collection → Data Inspection → Data Cleaning → EDA → Sentiment Analysis → Product Analysis → Power BI Dashboard → Business Insights**
-
----
-
 # 📁 Project Structure
 
-📦 Electronics-Customer-Reviews-Analysis
 ```text
-┣ 📁 Data
-┃  ┗ 📄 Cleaned Dataset
-┣ 📁 Python
-┃  ┗ 📓 Customer Reviews Analysis.ipynb
-┣ 📁 Power BI Dashboard
-┃  ┣ 🖼️ Home.png
-┃  ┣ 🖼️ Customer Satisfaction.png
-┃  ┣ 🖼️ Customer Feedback & Sentiment.png
-┃  ┣ 🖼️ Product Performance.png
-┃  ┣ 🖼️ Trends & Insights.png
-┃  ┗ 📊 Electronics Reviews Dashboard.pbix
-┣ 📁 Report
-┃  ┗ 📄 Project Report.pdf
-┗ 📖 README.md
+📦 Saudi-Ecommerce-Store-Insights
+
+ ┣ 📁 Data File
+ ┣ 🐍 Python Code
+ ┣ 📈 power bi dashboard
+ ┣ 📄 Report
+ ┗ 📖 README.md
